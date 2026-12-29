@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0b0f" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+<title>Маршрут к трихологу · Downtown, блок 21</title>
+<style>
+:root{
+  --bg:#0b0b0f; --card:#17171d; --card2:#1f1f27; --line:rgba(255,255,255,.08);
+  --text:#f5f5f7; --muted:#a1a1aa; --faint:#7c7c85;
+  --accent:#bf5af2; --accent-ink:#ffffff; --accent-soft:rgba(191,90,242,.15);
+  --car:#0a84ff; --car-soft:rgba(10,132,255,.15);
+  --walk:#30d158; --walk-soft:rgba(48,209,88,.15);
+  --warn:#ffd60a; --warn-soft:rgba(255,214,10,.10);
+  --radius:22px; --shadow:0 1px 0 rgba(255,255,255,.04) inset, 0 20px 40px -24px rgba(0,0,0,.6);
+}
+@media (prefers-color-scheme: light){
+  :root{
+    --bg:#f5f5f7; --card:#ffffff; --card2:#f3f3f6; --line:rgba(0,0,0,.08);
+    --text:#1d1d1f; --muted:#5b5b63; --faint:#7a7a80;
+    --accent:#8e3ccb; --accent-ink:#ffffff; --accent-soft:rgba(142,60,203,.10);
+    --car:#0066cc; --car-soft:rgba(0,102,204,.09);
+    --walk:#1a7f37; --walk-soft:rgba(26,127,55,.10);
+    --warn:#8a6100; --warn-soft:rgba(255,196,0,.16);
+    --shadow:0 1px 2px rgba(0,0,0,.04), 0 18px 40px -26px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:17px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+a{color:var(--car);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:820px;margin:0 auto;padding:0 18px}
+h1,h2,h3{letter-spacing:-.02em;line-height:1.15;margin:0}
+h1{font-size:clamp(36px,7.4vw,56px);font-weight:750;line-height:1.04}
+h2{font-size:clamp(25px,4.6vw,32px);font-weight:700;margin-bottom:6px}
+h3{font-size:20px;font-weight:650}
+p{margin:0 0 12px}
+.muted{color:var(--muted)} .faint{color:var(--faint)}
+.small{font-size:14px}
+section{padding:30px 0 6px}
+.sub{color:var(--muted);margin:0 0 14px}
+
+/* появление — только CSS, без JS */
+@keyframes fadeInUp{ from{opacity:0;transform:translateY(16px);} to{opacity:1;transform:translateY(0);} }
+.hero, .card, .tile, .panel{ animation:fadeInUp .5s ease-out both; }
+.tile:nth-child(2){animation-delay:.05s} .tile:nth-child(3){animation-delay:.1s} .tile:nth-child(4){animation-delay:.15s}
+@media (prefers-reduced-motion: reduce){ .hero, .card, .tile, .panel{ animation:none; opacity:1; transform:none; } }
+
+/* hero */
+.hero{padding:44px 0 4px}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;font-size:13px;font-weight:650;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.date-banner{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:20px;padding:16px 20px;border-radius:18px;
+  background:var(--accent);color:var(--accent-ink);font-size:clamp(19px,4.6vw,26px);font-weight:800;letter-spacing:.02em;line-height:1.2}
+.date-banner span{font-size:13px;font-weight:700;letter-spacing:.08em;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.2)}
+.lead{font-size:19px;color:var(--muted);max-width:640px;margin-top:16px}
+.lead b{color:var(--text)}
+.now{margin-top:18px;display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:18px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);max-width:640px}
+.now b{display:block;font-size:17px;font-variant-numeric:tabular-nums}
+.now .pulse{flex:none;width:12px;height:12px;border-radius:50%;margin-top:6px;background:var(--walk);box-shadow:0 0 0 5px var(--walk-soft)}
+
+/* buttons */
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 18px;border-radius:15px;
+  background:var(--card2);color:var(--text);font:600 16px/1.2 inherit;border:1px solid var(--line);cursor:pointer;text-decoration:none;
+  transition:background .2s,border-color .2s;-webkit-tap-highlight-color:transparent}
+.btn:hover{text-decoration:none;border-color:var(--faint)}
+.btn:focus-visible,.copy:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.big{flex:1 1 240px;min-height:64px;font-size:18px}
+.btn.car{background:var(--car);border-color:transparent;color:#fff}
+.btn.pin{background:var(--accent);border-color:transparent;color:#fff}
+.btn.wa{background:var(--walk);border-color:transparent;color:#fff}
+@media (prefers-color-scheme: dark){ .btn.wa{color:#04220d} }
+.note-under{margin-top:10px}
+
+/* tiles */
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:24px}
+@media (min-width:660px){.tiles{grid-template-columns:repeat(4,1fr)}}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:15px 15px 17px;box-shadow:var(--shadow)}
+.tile .k{font-size:13px;color:var(--muted);font-weight:500}
+.tile .v{font-size:25px;font-weight:700;letter-spacing:-.02em;margin-top:4px;font-variant-numeric:tabular-nums}
+.tile .s{font-size:13px;color:var(--faint);margin-top:2px}
+.tile.accent{border-color:color-mix(in srgb,var(--accent) 45%,transparent);background:linear-gradient(180deg,var(--accent-soft),transparent 80%),var(--card)}
+.tile.accent .v{color:var(--accent)}
+
+/* cards */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px;margin-bottom:18px;position:relative}
+.card-head{display:flex;gap:14px;align-items:center;margin-bottom:14px}
+.ico{flex:none;width:48px;height:48px;border-radius:15px;display:grid;place-items:center}
+.ico svg{width:24px;height:24px}
+.ico.acc{background:var(--accent-soft);color:var(--accent)}
+.ico.car{background:var(--car-soft);color:var(--car)}
+.ico.walk{background:var(--walk-soft);color:var(--walk)}
+.meta{font-size:15px;color:var(--muted);margin-top:2px}
+
+/* timeline */
+.tl{list-style:none;margin:0;padding:0}
+.tl li{position:relative;display:grid;grid-template-columns:78px 1fr;gap:14px;padding:0 0 20px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:90px;top:10px;bottom:-4px;width:2px;background:var(--line)}
+.tl li:last-child::before{display:none}
+.tl .t{font-weight:700;font-variant-numeric:tabular-nums;font-size:16px;text-align:right;padding-top:1px;white-space:nowrap}
+.tl .b{position:relative;padding-left:20px}
+.tl .b::before{content:"";position:absolute;left:-1px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--card);border:2px solid var(--faint)}
+.tl li.go .b::before{border-color:var(--car);background:var(--car)}
+.tl li.walk .b::before{border-color:var(--walk);background:var(--walk)}
+.tl li.key .b::before{border-color:var(--accent);background:var(--accent)}
+.tl li.key .t{color:var(--accent)}
+.tl b{display:block;font-weight:650}
+.tl span{display:block;color:var(--muted);font-size:15px;margin-top:2px}
+
+/* address */
+.addr{font-size:19px;line-height:1.45;font-weight:600;margin:2px 0 0}
+.addr .pt{display:block;font-weight:500;color:var(--muted);font-size:16px;margin-top:6px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.facts{display:grid;grid-template-columns:1fr;gap:10px;margin-top:16px}
+@media (min-width:600px){.facts{grid-template-columns:1fr 1fr}}
+.fact{background:var(--card2);border-radius:14px;padding:12px 14px}
+.fact .k{font-size:13px;color:var(--muted);margin-bottom:2px}
+.fact .v{font-weight:600}
+.fact .v small{font-weight:500;color:var(--muted)}
+.warn{display:flex;gap:12px;align-items:flex-start;background:var(--warn-soft);border-radius:14px;padding:14px 16px;margin-top:16px;font-size:15px}
+.warn svg{flex:none;width:22px;height:22px;color:var(--warn);margin-top:1px}
+
+/* entry photo + logo */
+figure{margin:0}
+.entry{display:grid;grid-template-columns:1fr;gap:12px}
+.photo{border-radius:16px;overflow:hidden;background:var(--card2);border:1px solid var(--line)}
+.photo img{display:block;width:100%;height:auto}
+.logo-tile{display:flex;align-items:center;justify-content:space-between;gap:14px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 18px;color:#7d6450;font-weight:600;font-size:14px}
+.logo-tile img{width:min(260px,62%);height:auto;display:block;flex:none}
+figcaption{font-size:14px;color:var(--muted);margin-top:10px}
+.look{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.look li{display:flex;gap:12px;align-items:flex-start}
+.look .n{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;background:var(--accent-soft);color:var(--accent);margin-top:1px}
+
+/* steps */
+.steps{counter-reset:s;list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start}
+.steps li::before{content:counter(s);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:15px;background:var(--card2);color:var(--text)}
+.car-card .steps li::before{background:var(--car-soft);color:var(--car)}
+.walk-card .steps li::before{background:var(--walk-soft);color:var(--walk)}
+.steps b{font-weight:650}
+.tip{margin-top:18px;padding:14px 16px;border-radius:14px;background:var(--card2);font-size:15px}
+.tip b{display:block;margin-bottom:2px}
+.pt-say{display:block;margin-top:6px;font-weight:600;color:var(--text)}
+
+/* sticker */
+.walk-card{margin-top:34px;padding-top:28px}
+.sticker{position:absolute;right:16px;top:-30px;width:112px;height:112px;border-radius:50%;overflow:hidden;
+  border:4px solid #fff;box-shadow:0 10px 24px -8px rgba(0,0,0,.45);transform:rotate(-7deg);z-index:2;background:#ddd}
+.sticker img{width:100%;height:100%;object-fit:cover;display:block}
+.walk-card .card-head{padding-right:118px}
+@media (max-width:440px){.sticker{width:90px;height:90px;top:-28px;right:12px}.walk-card .card-head{padding-right:96px}}
+
+/* maps */
+.gmap{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--card2);height:430px}
+.gmap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.gmap .fb{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px;color:var(--muted);font-size:15px}
+.plan{display:block;position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#efe6d6}
+.plan img{display:block;width:100%;height:auto}
+.plan svg{position:absolute;inset:0;width:100%;height:100%}
+.plan .route{fill:none;stroke:#fff;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
+.plan .route2{fill:none;stroke:#1a7f37;stroke-width:5;stroke-dasharray:2 9;stroke-linecap:round;stroke-linejoin:round}
+.plan .ring{fill:rgba(142,60,203,.16);stroke:#8e3ccb;stroke-width:5}
+.plan .mk circle{stroke:#fff;stroke-width:4}
+.plan .mk text{font:800 19px -apple-system,system-ui,sans-serif;fill:#fff;text-anchor:middle}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:12px;font-size:14.5px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend i{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;font-style:normal;font-size:12px;font-weight:800;color:#fff}
+.legend .lg-path{width:26px;height:0;border-radius:0;border-top:3px dashed var(--walk)}
+
+/* phrase */
+.phrase{background:var(--card2);border-radius:16px;padding:16px 18px}
+.phrase .pt{font-size:19px;font-weight:600;line-height:1.4}
+.phrase .ru{color:var(--muted);font-size:15px;margin-top:6px}
+
+/* tables */
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tbl{width:100%;border-collapse:collapse;font-size:16px;min-width:480px}
+.tbl th,.tbl td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{font-size:13px;font-weight:650;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;background:var(--card2)}
+.tbl td.num,.tbl th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tbl tr:last-child td{border-bottom:0}
+@media (max-width:560px){ .tbl{min-width:0;font-size:15px} .tbl th,.tbl td{padding:10px 10px} .tbl th{font-size:11.5px;letter-spacing:.02em} }
+
+.check{list-style:none;padding:0;margin:0}
+.check li{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.check li:last-child{border-bottom:0}
+.check .ck{flex:none;width:24px;height:24px;border-radius:8px;border:2px solid var(--faint);margin-top:1px}
+
+.copy{flex:none;min-height:44px;min-width:44px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font:600 14px/1 inherit;cursor:pointer}
+.toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(30px);opacity:0;
+  background:var(--text);color:var(--bg);padding:12px 18px;border-radius:14px;font-size:15px;font-weight:600;transition:.25s;pointer-events:none;z-index:1000}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+footer{padding:34px 0 60px;color:var(--faint);font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="eyebrow"><span class="dot"></span>Точка А → Точка Б · Рио-де-Жанейро</div>
+  <h1>Маршрут<br>к трихологу</h1>
+  <div class="date-banner" id="banner">ВЫЕЗД ЗА 40 МИНУТ ДО ЗАПИСИ<span id="bannerDay">ДАТА — ПО ПОДТВЕРЖДЕНИЮ</span></div>
+  <p class="lead"><b>Dra. Daniela Kampel Stolnicki</b>: дерматолог, лечит в том числе болезни волос и кожи головы. Кабинет в комплексе <b>Shopping Downtown</b> (Av. das Américas, 500, Barra da Tijuca): <b>блок 21, вход Portaria A, loja 148</b>.</p>
+  <div class="now" id="now" aria-live="polite">
+    <span class="pulse"></span>
+    <div><b id="nowTitle">Выезжайте за 40 минут до записи</b><span class="muted small" id="nowText">На машине 9–11 минут без пробок, остальное — запас на пробки и 3–4 минуты пешком.</span></div>
+  </div>
+  <div class="btns">
+    <a class="btn big car" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cl%C3%ADnica%20Dermatol%C3%B3gica%20Dra%20Daniela%20Kampel%20Stolnicki&amp;destination_place_id=ChIJizbb2S3VmwARXt_TPCNjku0&amp;travelmode=driving" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M6 17v2M18 17v2M3 13l2-6a2 2 0 0 1 1.9-1.4h10.2A2 2 0 0 1 19 7l2 6v4H3z"/><circle cx="7.5" cy="13.5" r="1"/><circle cx="16.5" cy="13.5" r="1"/></svg>
+      Маршрут на машине</a>
+    <a class="btn big pin" href="https://www.google.com/maps/search/?api=1&amp;query=Cl%C3%ADnica%20Dermatol%C3%B3gica%20Dra%20Daniela%20Kampel%20Stolnicki&amp;query_place_id=ChIJizbb2S3VmwARXt_TPCNjku0" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+      Клиника в Google Картах</a>
+  </div>
+  <p class="small faint note-under">Обе кнопки открывают карточку клиники в Google Картах. Маршрут строится от вашего текущего местоположения.</p>
+
+  <div class="tiles">
+    <div class="tile accent"><div class="k">Запись</div><div class="v" id="tAppt">—</div><div class="s" id="tApptS">время из подтверждения</div></div>
+    <div class="tile"><div class="k">Выезд из точки А</div><div class="v" id="tDep">за 40 мин</div><div class="s" id="tDepS">до записи</div></div>
+    <div class="tile"><div class="k">На машине</div><div class="v">9–11 мин</div><div class="s">≈ 7,2–7,8 км, без пробок</div></div>
+    <div class="tile"><div class="k">Пешком от высадки</div><div class="v">3–4 мин</div><div class="s">≈ 250 м до блока 21</div></div>
+  </div>
+</header>
+
+<section id="plan">
+  <h2>План</h2>
+  <p class="sub" id="planSub">Время отсчитано от времени записи.</p>
+  <div class="card">
+    <ol class="tl">
+      <li class="go" data-off="-40"><div class="t">за 40 мин</div><div class="b"><b>Выезд из точки А</b><span>Такси, Uber или машина: ≈ 7,2–7,8 км, 9–11 минут без пробок. Остальное время — запас на пробки на Av. das Américas.</span></div></li>
+      <li data-off="-29"><div class="t">в пути</div><div class="b"><b>Дорога до Downtown</b><span>Google Карты приведут к южному входу комплекса со стороны Av. das Américas: там остановка автобуса, пешеходный вход и стоянка такси.</span></div></li>
+      <li class="walk" data-off="-12"><div class="t">за 12 мин</div><div class="b"><b>Высадка у южного входа</b><span>Дальше пешком ≈ 250 м, 3–4 минуты: вдоль проспекта до блока 4, затем налево мимо ресторана Outback.</span></div></li>
+      <li data-off="-7"><div class="t">за 7 мин</div><div class="b"><b>Вход «Portaria A», блок 21</b><span>Внутренний дворик (pátio interno), первый этаж (térreo), loja 148. Остаётся 5–10 минут запаса.</span></div></li>
+      <li class="key" data-off="0"><div class="t">запись</div><div class="b"><b>Приём у трихолога</b><span>В прошлый раз консультация заняла 30–40 минут. Если опаздываете, позвоните или напишите в WhatsApp: <a href="tel:+5521999104911" style="white-space:nowrap">(21) 99910-4911</a>.</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="adres">
+  <h2>Точка Б: точный адрес</h2>
+  <div class="card">
+    <div class="card-head">
+      <div class="ico acc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+      <div><h3>Clínica Dermatológica Dra Daniela Kampel Stolnicki</h3><div class="meta">Даниэла Кампел Столницки · CRM-RJ 1049534</div></div>
+    </div>
+    <p class="addr">Avenida das Américas, 500 — Bloco 21 A, loja 148, pátio interno, térreo<span class="pt">Shopping Downtown, Barra da Tijuca, Rio de Janeiro — RJ, CEP 22640-904</span></p>
+    <div class="row">
+      <button class="btn" type="button" data-copy="Avenida das Américas, 500 - Downtown - Bloco 21 A, loja 148, pátio interno, térreo - Barra da Tijuca, Rio de Janeiro - RJ, 22640-904">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Копировать адрес</button>
+      <a class="btn" href="tel:+5521999104911">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(21) 99910-4911</a>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Cl%C3%ADnica%20Dermatol%C3%B3gica%20Dra%20Daniela%20Kampel%20Stolnicki&amp;query_place_id=ChIJizbb2S3VmwARXt_TPCNjku0" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 4-6 2v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Точка на карте</a>
+    </div>
+    <div class="facts">
+      <div class="fact"><div class="k">Где внутри комплекса</div><div class="v">Блок 21, вход «Portaria A» <small>· внутренний дворик, первый этаж</small></div></div>
+      <div class="fact"><div class="k">Часы в карточке Google</div><div class="v">Вторник 09:00–19:00 <small>· других дней в карточке нет</small></div></div>
+      <div class="fact"><div class="k">Связь</div><div class="v">Телефон и WhatsApp (21) 99910-4911 <small>· секретарь Fabiana</small></div></div>
+      <div class="fact"><div class="k">Оплата</div><div class="v">Наличными <small>· в прошлый раз 650 R$ ≈ $114,66</small></div></div>
+    </div>
+    <div class="warn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg>
+      <div><b>Метка Google стоит у южного входа в Downtown, а не у самого блока 21.</b> До блока от неё ≈ 200 м. Для поездки это удобно: навигатор и такси привезут к пешеходному входу у остановки. Последние 3–4 минуты идите по шагам «Пешком» ниже, а не по стрелке навигатора.</div>
+    </div>
+  </div>
+</section>
+
+<section id="vhod">
+  <h2>Как выглядит вход</h2>
+  <p class="sub">Ориентир по вывеске и соседям.</p>
+  <div class="card">
+    <figure class="entry">
+      <div class="photo"><img src="img/bloco-21-vhod.jpg" width="1280" height="960" decoding="async" alt="Вход Portaria A блока 21 в Downtown: стеклянный вестибюль, тёмная табличка «Portaria A · Bloco 21», рядом оптика New Ótica, вдали здание Cinemark"></div>
+      <div class="logo-tile"><img src="img/logo.png" width="589" height="218" decoding="async" alt="Логотип клиники: буква D и надпись Daniela Kampel Stolnicki, Dermatologista"><span>Логотип клиники</span></div>
+    </figure>
+    <ul class="look">
+      <li><span class="n">1</span><span>Стеклянный вестибюль с чёрной рамкой. Справа от него тёмная табличка <b>«Portaria A · Bloco 21»</b>.</span></li>
+      <li><span class="n">2</span><span>Через стекло видна вывеска клиники <b>STOLNICKI</b>.</span></li>
+      <li><span class="n">3</span><span>Рядом оптика <b>New Ótica</b> с белой вывеской. Через площадь видно здание <b>Cinemark</b> с широкой лестницей.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="doroga">
+  <h2>Как добраться</h2>
+  <p class="sub">Расстояния от точки А приблизительные.</p>
+
+  <div class="card car-card">
+    <div class="card-head">
+      <div class="ico car"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M6 17v2M18 17v2M3 13l2-6a2 2 0 0 1 1.9-1.4h10.2A2 2 0 0 1 19 7l2 6v4H3z"/><circle cx="7.5" cy="13.5" r="1"/><circle cx="16.5" cy="13.5" r="1"/></svg></div>
+      <div><h3>На такси, Uber или с водителем</h3><div class="meta">≈ 7,2–7,8 км · 9–11 мин без пробок</div></div>
+    </div>
+    <ol class="steps">
+      <li><div><b>Выезд за 40 минут до записи.</b> Нажмите «Маршрут на машине»: Google Карты поведут к карточке клиники.</div></li>
+      <li><div><b>Последний отрезок идёт по Av. das Américas.</b> Маршрут закончится у южного входа Downtown: там остановка автобуса, пешеходный вход и стоянка такси, рядом блоки 2 и 3.</div></li>
+      <li><div><b>Выходите здесь</b> и идите по шагам «Пешком» ниже: ≈ 250 м, 3–4 минуты.</div></li>
+    </ol>
+    <div class="tip"><b>Для Uber</b>В поле «Куда» начните вводить «Clínica Dermatológica Dra Daniela Kampel Stolnicki» или вставьте адрес (кнопка «Копировать адрес» выше). Водителю можно сказать:
+      <span class="pt-say">«Pode me deixar na entrada do Downtown, perto do ponto de táxi».</span>
+      <span class="muted">«Высадите меня у входа в Downtown, у стоянки такси».</span></div>
+  </div>
+
+  <div class="card car-card">
+    <div class="card-head">
+      <div class="ico car"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg></div>
+      <div><h3>На своей машине</h3><div class="meta">Платная парковка Downtown</div></div>
+    </div>
+    <ol class="steps">
+      <li><div><b>Въезды на парковку — с Av. das Américas.</b> На официальной карте комплекса ниже они отмечены зелёными стрелками.</div></li>
+      <li><div><b>Ставьте машину ближе к блокам 4–7</b> (южная часть комплекса). Оттуда до блока 21 идите по шагам 2–4 «Пешком».</div></li>
+      <li><div><b>Тариф:</b> до 15 минут бесплатно, 16–30 минут 16 R$ (≈ $2,82), до 1 часа 20 R$ (≈ $3,53), до 2 часов 25 R$ (≈ $4,41), до 3 часов 30 R$ (≈ $5,29). На приём с дорогой пешком закладывайте 1–2 часа.</div></li>
+      <li><div><b>Оплатить нужно до выезда.</b> Автоматы с картой работают круглосуточно в блоках 6, 10, 15, 17, 18, 19 и 23. В блоке 17 у Cinemark есть ещё касса с сотрудником, там принимают и наличные. После оплаты на выезд даётся 15 минут.</div></li>
+    </ol>
+    <p class="small faint" style="margin:14px 0 0">Также принимают метки Sem Parar, ConectCar и Veloe.</p>
+  </div>
+
+  <div class="card walk-card">
+    <div class="sticker"><img src="img/kotik-shchetka.jpg" width="320" height="320" alt="Смешной котик жмурится от удовольствия, пока его причёсывают щёткой" title="Котик тоже следит за шерстью"></div>
+    <div class="card-head">
+      <div class="ico walk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="4" r="2"/><path d="m9 20 3-6 3 3v4M7 12l2-4 4 1 3 3M12 14l-1-5"/></svg></div>
+      <div><h3>Пешком от высадки</h3><div class="meta">≈ 250 м · 3–4 мин</div></div>
+    </div>
+    <ol class="steps">
+      <li><div><b>Встаньте лицом к комплексу</b> (Av. das Américas за спиной) и <b>поверните направо</b>. Идите ≈ 115 м по аллее вдоль проспекта: слева будут блоки 3 и 4.</div></li>
+      <li><div><b>Сразу за блоком 4 поверните налево</b> и идите прямо ≈ 130 м. Блок 4 будет слева, ресторан <b>Outback Steakhouse</b> (блок 7) справа.</div></li>
+      <li><div><b>Аллея выведет к блоку 21.</b> Справа откроется площадь со зданием Cinemark. Вход «Portaria A» смотрит на эту площадь: стеклянный вестибюль и табличка «Portaria A · Bloco 21», как на фото выше.</div></li>
+      <li><div><b>Внутри пройдите во внутренний дворик</b> (pátio interno) на первом этаже (térreo). Там loja 148.</div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="karta">
+  <h2>Карта</h2>
+  <p class="sub">Карточка клиники в Google Картах. Красная метка — это южный вход, куда привезёт навигатор.</p>
+  <div class="card">
+    <div class="gmap">
+      <div class="fb">Карта загружается… Если она не появилась, откройте <a href="https://www.google.com/maps/search/?api=1&amp;query=Cl%C3%ADnica%20Dermatol%C3%B3gica%20Dra%20Daniela%20Kampel%20Stolnicki&amp;query_place_id=ChIJizbb2S3VmwARXt_TPCNjku0" target="_blank" rel="noopener">клинику в Google Картах</a>.</div>
+      <iframe src="https://maps.google.com/maps?cid=17118854136584200030&amp;z=17&amp;hl=ru&amp;output=embed" title="Google Карты: Clínica Dermatológica Dra Daniela Kampel Stolnicki" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </div>
+    <div class="row">
+      <a class="btn car" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cl%C3%ADnica%20Dermatol%C3%B3gica%20Dra%20Daniela%20Kampel%20Stolnicki&amp;destination_place_id=ChIJizbb2S3VmwARXt_TPCNjku0&amp;travelmode=driving" target="_blank" rel="noopener">Маршрут на машине</a>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Cl%C3%ADnica%20Dermatol%C3%B3gica%20Dra%20Daniela%20Kampel%20Stolnicki&amp;query_place_id=ChIJizbb2S3VmwARXt_TPCNjku0" target="_blank" rel="noopener">Открыть в Google Картах</a>
+    </div>
+  </div>
+
+  <h3 style="margin:26px 0 6px">Последние 250 метров</h3>
+  <p class="sub">Официальная карта Downtown с отмеченным путём от высадки до блока 21. Путь нарисован примерно.</p>
+  <div class="card">
+    <a class="plan" href="img/mapa-downtown.jpg" target="_blank" rel="noopener" aria-label="Открыть официальную карту Downtown целиком">
+      <img src="img/mapa-downtown-chast.jpg" width="1240" height="680" decoding="async" alt="Официальная карта Downtown: блоки 1–23, у Av. das Américas остановка и стоянка такси; отмечены высадка, поворот у блока 4 и блок 21">
+      <svg viewBox="0 0 620 340" aria-hidden="true">
+        <circle class="ring" cx="353" cy="140" r="52"/>
+        <path class="route" d="M168 280 L350 279 L354 196"/>
+        <path class="route2" d="M168 280 L350 279 L354 196"/>
+        <g class="mk"><circle cx="168" cy="280" r="17" fill="#0066cc"/><text x="168" y="287">1</text></g>
+        <g class="mk"><circle cx="350" cy="279" r="17" fill="#1a7f37"/><text x="350" y="286">2</text></g>
+        <g class="mk"><circle cx="354" cy="196" r="17" fill="#8e3ccb"/><text x="354" y="203">3</text></g>
+      </svg>
+    </a>
+    <div class="legend">
+      <span><i style="background:#0066cc">1</i>Высадка: остановка и стоянка такси, сюда ведёт Google</span>
+      <span><i style="background:#1a7f37">2</i>Поворот налево за блоком 4</span>
+      <span><i style="background:#8e3ccb">3</i>Блок 21, вход «Portaria A»</span>
+      <span><i class="lg-path"></i>Пеший путь ≈ 250 м</span>
+    </div>
+    <p class="small faint" style="margin:10px 0 0">Красный значок с попкорном — Cinemark, жёлтое «такси» — стоянки такси, зелёные стрелки — въезды для машин. Карта комплекса — с сайта downtown.com.br. Нажмите на неё, чтобы открыть целиком.</p>
+  </div>
+
+  <figure class="photo" style="margin-top:4px">
+    <img src="img/downtown-praca-cinemark.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Центральная площадь Downtown с белым тентом и зданием Cinemark">
+  </figure>
+  <figcaption>Главный ориентир внутри комплекса — центральная площадь и здание Cinemark. Блок 21 стоит к западу от него.</figcaption>
+</section>
+
+<section id="zabludilis">
+  <h2>Если заблудились</h2>
+  <p class="sub">Покажите или прочитайте охраннику комплекса либо продавцу в любом магазине.</p>
+  <div class="card">
+    <div class="phrase">
+      <div class="pt">Com licença! Estou procurando a clínica da Dra. Daniela Kampel Stolnicki, no bloco 21, Portaria A, loja 148, no pátio interno. Por onde eu vou?</div>
+      <div class="ru">«Извините! Я ищу клинику доктора Даниэлы Кампел Столницки: блок 21, вход Portaria A, помещение 148, во внутреннем дворике. Как пройти?»</div>
+    </div>
+    <div class="row">
+      <button class="btn" type="button" data-copy="Com licença! Estou procurando a clínica da Dra. Daniela Kampel Stolnicki, no bloco 21, Portaria A, loja 148, no pátio interno. Por onde eu vou?">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Копировать фразу</button>
+      <a class="btn" href="tel:+5521999104911">Позвонить в клинику</a>
+      <a class="btn wa" href="https://wa.me/message/CB5QRDW7OGPHD1" target="_blank" rel="noopener">WhatsApp клиники</a>
+    </div>
+    <div class="facts">
+      <div class="fact"><div class="k">Комплекс Downtown</div><div class="v">Открыт круглосуточно <small>· телефон (21) 2494-7072</small></div></div>
+      <div class="fact"><div class="k">Ориентиры рядом с блоком 21</div><div class="v">Cinemark (блок 17), Outback (блок 7), New Ótica</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="vremya">
+  <h2>Расстояния и время</h2>
+  <div class="panel scroll">
+    <table class="tbl">
+      <thead><tr><th>Отрезок</th><th>Расстояние</th><th class="num">Время</th></tr></thead>
+      <tbody>
+        <tr><td>Точка А → южный вход Downtown, на машине</td><td>≈ 7,2–7,8 км</td><td class="num">9–11 мин*</td></tr>
+        <tr><td>Высадка → блок 21, вход Portaria A</td><td>≈ 250 м</td><td class="num">3–4 мин</td></tr>
+        <tr><td>Точка А → клиника пешком</td><td>≈ 5,5–6,1 км</td><td class="num">75–80 мин</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="small faint" style="margin-top:10px">* Без пробок. Время с учётом пробок покажут Google Карты по кнопке «Маршрут на машине».</p>
+</section>
+
+<section id="stoimost">
+  <h2>Стоимость</h2>
+  <div class="panel scroll">
+    <table class="tbl">
+      <thead><tr><th>Что</th><th>Оплата</th><th class="num">R$</th><th class="num">≈ $</th></tr></thead>
+      <tbody>
+        <tr><td>Консультация трихолога <span class="muted small">(цена прошлой записи, 15.12)</span></td><td>Наличными</td><td class="num">650,00</td><td class="num">114,66</td></tr>
+        <tr><td>Парковка до 2 часов <span class="muted small">(если на своей машине)</span></td><td>Карта; наличные — в кассе блока 17</td><td class="num">25,00</td><td class="num">4,41</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="small faint" style="margin-top:10px">Курс ЦБ Бразилии (PTAX, продажа) на 28.12.2026: 5,6691 R$ за $1. Пример: 650 ÷ 5,6691 = 114,66. Актуальную цену консультации уточните при подтверждении записи.</p>
+</section>
+
+<section id="ne-zabyt">
+  <h2>Не забыть</h2>
+  <div class="panel" style="padding:4px 18px">
+    <ul class="check">
+      <li><span class="ck"></span><span>Наличные на консультацию: в прошлый раз 650 R$ (≈ $114,66).</span></li>
+      <li><span class="ck"></span><span>Выехать за 40 минут до записи.</span></li>
+      <li><span class="ck"></span><span>Выйти у южного входа Downtown и идти к блоку 21, вход «Portaria A», loja 148 во внутреннем дворике.</span></li>
+      <li><span class="ck"></span><span>Если на своей машине — оплатить парковку в автомате до выезда.</span></li>
+    </ul>
+  </div>
+</section>
+
+<footer>Проверено 29.12.2026 · Точка А — примерная точка выезда по делам<br>Котик: Jiaqian AirplaneFan, CC BY 3.0, Wikimedia Commons</footer>
+</div>
+
+<div class="toast" id="toast" role="status">Скопировано</div>
+
+<script>
+// Дата и время записи. Заполнить, когда клиника подтвердит запись, например {date:'2027-01-05', time:'12:00'}.
+// Можно и через ссылку: ?d=2027-01-05&t=12:00
+var APPT = {date:'', time:''};
+var LEAD_MIN = 40; // выезд за 40 минут до записи
+(function(){
+  var TZ='America/Sao_Paulo';
+  try{
+    var q=new URLSearchParams(location.search);
+    if(/^\d{4}-\d{2}-\d{2}$/.test(q.get('d')||'')) APPT.date=q.get('d');
+    if(/^\d{1,2}:\d{2}$/.test(q.get('t')||'')) APPT.time=q.get('t').padStart(5,'0');
+  }catch(e){}
+  function pad(n){return (n<10?'0':'')+n}
+  function rioHM(ms){ return new Intl.DateTimeFormat('ru-RU',{timeZone:TZ,hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date(ms)); }
+  var appt=null;
+  if(APPT.date && APPT.time){ appt=Date.parse(APPT.date+'T'+APPT.time+':00-03:00'); if(isNaN(appt)) appt=null; }
+  if(appt){
+    var d=new Date(appt);
+    var dm=new Intl.DateTimeFormat('ru-RU',{timeZone:TZ,day:'numeric',month:'long'}).format(d);
+    var wd=new Intl.DateTimeFormat('ru-RU',{timeZone:TZ,weekday:'long'}).format(d);
+    var hm=rioHM(appt), dep=rioHM(appt-LEAD_MIN*60000);
+    var b=document.getElementById('banner');
+    b.innerHTML=''; b.appendChild(document.createTextNode(('ЗАПИСЬ НА '+dm+', ВРЕМЯ '+hm).toUpperCase()));
+    var sp=document.createElement('span'); sp.textContent=wd.toUpperCase(); b.appendChild(sp);
+    document.getElementById('tAppt').textContent=hm;
+    document.getElementById('tApptS').textContent=dm+', '+wd;
+    document.getElementById('tDep').textContent=dep;
+    document.getElementById('tDepS').textContent='за '+LEAD_MIN+' минут до записи';
+    document.getElementById('planSub').textContent='План на '+dm+' ('+wd+').';
+    document.querySelectorAll('.tl li[data-off]').forEach(function(li){
+      var off=+li.getAttribute('data-off'), t=li.querySelector('.t');
+      if(off===-29) t.textContent=rioHM(appt-39*60000)+'–'+rioHM(appt-12*60000);
+      else t.textContent=rioHM(appt+off*60000);
+    });
+  }
+  var title=document.getElementById('nowTitle'), text=document.getElementById('nowText');
+  function tick(){
+    var now=Date.now(), nowHM=rioHM(now);
+    if(!appt){ title.textContent='Сейчас в Рио '+nowHM+' · выезд за '+LEAD_MIN+' минут до записи'; return; }
+    var depMs=appt-LEAD_MIN*60000, left=Math.round((depMs-now)/60000);
+    if(now<depMs){
+      if(left>=1440){ var days=Math.floor(left/1440); title.textContent='Сейчас в Рио '+nowHM+' · до выезда '+days+' дн. '+Math.floor(left%1440/60)+' ч'; }
+      else if(left>=60){ title.textContent='Сейчас в Рио '+nowHM+' · до выезда '+Math.floor(left/60)+' ч '+pad(left%60)+' мин'; }
+      else { title.textContent='Сейчас в Рио '+nowHM+' · до выезда '+left+' мин'; }
+      text.textContent='Выезд в '+rioHM(depMs)+', запись в '+rioHM(appt)+'.';
+    } else if(now<appt){
+      title.textContent='Пора выезжать! Сейчас в Рио '+nowHM;
+      text.textContent='До записи '+Math.max(0,Math.round((appt-now)/60000))+' мин. Нажмите «Маршрут на машине».';
+    } else if(now<appt+45*60000){
+      title.textContent='Сейчас в Рио '+nowHM+' · идёт приём';
+      text.textContent='Запись была в '+rioHM(appt)+'.';
+    } else {
+      title.textContent='Этот приём уже прошёл';
+      text.textContent='Запись была в '+rioHM(appt)+'.';
+    }
+  }
+  try{ tick(); setInterval(tick,30000); }catch(e){}
+
+  // копирование
+  var toast=document.getElementById('toast'), tt;
+  function show(){ toast.classList.add('on'); clearTimeout(tt); tt=setTimeout(function(){toast.classList.remove('on')},1600); }
+  document.querySelectorAll('[data-copy]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var t=b.getAttribute('data-copy');
+      if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(show,function(){}); }
+      else { var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy');show();}catch(e){} ta.remove(); }
+    });
+  });
+})();
+</script>
+<script type="module">
+// Framer Motion (motion) — только микроанимации нажатия и стикера, видимость от него не зависит.
+(async () => {
+  try{
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const { animate } = await import("https://cdn.jsdelivr.net/npm/motion@11/+esm");
+    document.querySelectorAll('.btn, .copy').forEach(el => {
+      el.addEventListener('pointerdown', () => animate(el, { scale: 0.96 }, { duration: 0.12 }));
+      const up = () => animate(el, { scale: 1 }, { type: 'spring', stiffness: 500, damping: 22 });
+      el.addEventListener('pointerup', up); el.addEventListener('pointerleave', up);
+    });
+    const s = document.querySelector('.sticker');
+    if (s){
+      const wiggle = () => animate(s, { rotate: [-7, 6, -10, 3, -7], scale: [1, 1.08, 1] }, { duration: 0.7 });
+      s.addEventListener('pointerenter', wiggle); s.addEventListener('click', wiggle);
+    }
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
