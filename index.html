@@ -109,7 +109,7 @@ section{padding:30px 0 6px}
 .tl li:last-child{padding-bottom:0}
 .tl li::before{content:"";position:absolute;left:90px;top:10px;bottom:-4px;width:2px;background:var(--line)}
 .tl li:last-child::before{display:none}
-.tl .t{font-weight:700;font-variant-numeric:tabular-nums;font-size:16px;text-align:right;padding-top:1px;white-space:nowrap}
+.tl .t{font-weight:700;font-variant-numeric:tabular-nums;font-size:16px;text-align:right;padding-top:1px}
 .tl .b{position:relative;padding-left:20px}
 .tl .b::before{content:"";position:absolute;left:-1px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--card);border:2px solid var(--faint)}
 .tl li.go .b::before{border-color:var(--car);background:var(--car)}
@@ -243,7 +243,7 @@ footer{padding:34px 0 60px;color:var(--faint);font-size:13px;text-align:center}
   <div class="card">
     <ol class="tl">
       <li class="go" data-off="-40"><div class="t">10:20</div><div class="b"><b>Выезд из точки А</b><span>Такси, Uber или машина: ≈ 7,2–7,8 км, 9–11 минут без пробок. Остальное время — запас на пробки на Av. das Américas.</span></div></li>
-      <li data-off="-29"><div class="t">10:21–10:48</div><div class="b"><b>Дорога до Downtown</b><span>Google Карты приведут к южному входу комплекса со стороны Av. das Américas: там остановка автобуса, пешеходный вход и стоянка такси.</span></div></li>
+      <li data-off="-29"><div class="t">10:21–<wbr>10:48</div><div class="b"><b>Дорога до Downtown</b><span>Google Карты приведут к южному входу комплекса со стороны Av. das Américas: там остановка автобуса, пешеходный вход и стоянка такси.</span></div></li>
       <li class="walk" data-off="-12"><div class="t">10:48</div><div class="b"><b>Высадка у южного входа</b><span>Дальше пешком ≈ 250 м, 3–4 минуты: вдоль проспекта до блока 4, затем налево мимо ресторана Outback.</span></div></li>
       <li data-off="-7"><div class="t">10:53</div><div class="b"><b>Вход «Portaria A», блок 21</b><span>Внутренний дворик (pátio interno), первый этаж (térreo), loja 148. Остаётся 5–10 минут запаса.</span></div></li>
       <li class="key" data-off="0"><div class="t">11:00</div><div class="b"><b>Приём у трихолога</b><span>Консультация 650 R$ (≈ $114,66), оплата наличными. В прошлый раз приём занял 30–40 минут. Если опаздываете, позвоните или напишите в WhatsApp: <a href="tel:+5521999104911" style="white-space:nowrap">(21) 99910-4911</a>.</span></div></li>
@@ -398,9 +398,9 @@ footer{padding:34px 0 60px;color:var(--faint);font-size:13px;text-align:center}
   <h2>Стоимость</h2>
   <div class="panel scroll">
     <table class="tbl">
-      <thead><tr><th>Что</th><th>Оплата</th><th class="num">R$</th><th class="num">≈ $</th></tr></thead>
+      <thead><tr><th>Что</th><th class="num">R$</th><th class="num">≈ $</th></tr></thead>
       <tbody>
-        <tr><td>Консультация трихолога</td><td>Наличными</td><td class="num">650,00</td><td class="num">114,66</td></tr>
+        <tr><td>Консультация трихолога <span class="muted small">· наличными</span></td><td class="num">650,00</td><td class="num">114,66</td></tr>
       </tbody>
     </table>
   </div>
@@ -443,7 +443,7 @@ var LEAD_MIN = 40; // выезд за 40 минут до записи
     document.getElementById('planSub').textContent='План на '+dm+' ('+wd+').';
     document.querySelectorAll('.tl li[data-off]').forEach(function(li){
       var off=+li.getAttribute('data-off'), t=li.querySelector('.t');
-      if(off===-29) t.textContent=rioHM(appt-39*60000)+'–'+rioHM(appt-12*60000);
+      if(off===-29) t.innerHTML=rioHM(appt-39*60000)+'–<wbr>'+rioHM(appt-12*60000);
       else t.textContent=rioHM(appt+off*60000);
     });
   }
